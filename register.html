@@ -1,0 +1,127 @@
+<!doctype html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Prince George Chess Club</title>
+      <link href="style.css" rel="stylesheet" type="text/css">
+	   <link href="forms.css" rel="stylesheet" type="text/css">
+      <link rel="stylesheet" href="https://use.typekit.net/lwh2wul.css">
+   </head>
+   <body>
+      <!-- Main Container -->
+      <div class="container">
+         <!-- Header -->
+         <header class="header">
+            <div class="logo">
+               <img src="images/chesslogo.png" alt="logo" width="200"
+                  height="200">
+            </div>
+            <nav>
+               <ul>
+                  <li><a href="index.html">Home</a></li>
+				  <li>
+                     <a href="#">Programs</a>
+                     <ul>
+                        <li><a href="onlineclass.html">Online Class</a></li>
+                        <li><a href="inperson.html">In-Person</a></li>
+                        <li><a href="afterclass.html">After-School</a></li>
+                     </ul>
+                  </li>
+                  <li><a href="register.html">Events</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+               </ul>
+            </nav>
+         </header>
+         <!-- Register -->
+         <section>
+            <div class="register" style="background-color:#8BC249;height:200px;font-family:roboto;">
+               <center><span style="color:white;font-size:50px;"><br>
+                  REGISTER TO OUR EVENTS</span>
+               </center>
+            </div>
+         </section>
+         <!-- register form-->
+         <section>
+            <center>
+               <div class="intro-container">
+                  <h1>Join Our Upcoming Chess Events</h1>
+                  <p>Select one or more tournaments to participate in and be a part of our exciting chess community events!</p>
+               </div>
+               <div class="contact-form-container">
+                  <form action="#" method="post" class="contact-form">
+                     <label for="name">Full Name</label>
+                     <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+                     <label for="email">Email</label>
+                     <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+                     <label for="phone">Phone Number</label>
+                     <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+                     <fieldset>
+                        <legend>Select Events to Join:</legend>
+                        <label>
+                        <input type="checkbox" name="events" value="halloween-open">
+                        November 10 - Halloween Open Chess Tournament
+                        </label><br>
+                        <label>
+                        <input type="checkbox" name="events" value="rapid-under20">
+                        December 5 - Rapid Chess Tournament, Under 20 Years Old
+                        </label><br>
+                        <label>
+                        <input type="checkbox" name="events" value="friendly-tournament">
+                        January 1 - After-School Chess Program Kicks Off with Friendly Tournament
+                        </label>
+						<label>
+                        <input type="checkbox" name="events" value="friendly-tournament">
+                        February 2 - Inter-School Chess Tournament
+                        </label>
+                     </fieldset>
+                     <label for="message">Comments or Questions</label>
+                     <textarea id="message" name="message" rows="5" placeholder="Let us know if you have any questions or special requests"></textarea>
+                     <button type="submit">Register for Events</button>
+                  </form>
+               </div>
+            </center>
+         </section>
+         <!-- Footer Section -->
+         <footer id="contact">
+            <div class="row">
+               <div class="column2">
+                  <div class="logo">
+                     <img src="images/chesslogo.png" alt="logo" width="300"
+                        height="300">
+                  </div>
+               </div>
+               <div class="column2">
+                  <h2>
+                     GET IN TOUCH
+                  </h2>
+                  <span class="icon"><img src="images/icon_email.png" alt="logo" width="30"
+                     height="30">
+                  <a>250-551-4678</a>
+                  </span> 
+                  <span class="icon"><img src="images/icon_phone.png" alt="logo" width="30"
+                     height="30">
+                  <a>info@princegeorgechessclub.org</a>
+                  </span>
+                  <span class="icon"><img src="images/icon_location.png" alt="logo" width="30"
+                     height="30">
+                  <a>888 Canada Games Way, 
+                  Prince George, BC Canada</a>
+                  </span>
+               </div>
+               <div class="column2">
+                  <h2>SUBSCRIBE </h2>
+                  <form action="subscribe.php" method="post" class="subscribe-form">
+                  <input type="email" name="email" placeholder="Enter your email" required>
+                  <button type="submit">Subscribe</button>
+               </form>
+               </div>
+            </div>
+         </footer>
+         <!-- Copyrights Section -->
+         <div class="copyright">©2024 Prince George Chess Club. All rights reserved</div>
+      </div>
+      <!-- Main Container Ends -->
+   </body>
+</html>
